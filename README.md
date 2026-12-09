@@ -1,50 +1,30 @@
+# Milk Production Optimisation in Excel
 
-# Data & Business Analytics Portfolio
+Academic business optimisation project by Anastasiia Katushkova, Business & Economics student at HSE University.
 
-Selected academic projects in data analysis, machine learning
-and business optimisation.
+## Objective
 
-## Featured Projects
+Explore production planning and resource allocation for milk production using spreadsheet modelling and mathematical optimisation.
 
-### IMDb Rating Prediction
+## Approach
 
-Exploratory data analysis and machine learning modelling using
-a dataset of 5,043 movies.
+- Translate the production planning case into a spreadsheet-based optimisation model.
+- Represent the decision variables, objective and operational constraints in Excel.
+- Document the model and its business interpretation in the accompanying report.
 
-- Data preprocessing and feature engineering
-- Correlation analysis and data visualisation
-- Comparison of five regression models
-- Gradient Boosting: test R² = 0.614, MAE = 0.483
+**Tools:** Microsoft Excel, mathematical optimisation, spreadsheet modelling.
 
-**Tools:** Python, pandas, NumPy, scikit-learn,
-Matplotlib, Seaborn, statsmodels.
+## Project files
 
-[View Jupyter Notebook](predicting_movie_success.ipynb)
+| File | Description |
+| --- | --- |
+| [Excel optimisation model](excel_models/Milk_production_optimisation_model.xlsx) | Original workbook |
+| [Project report](excel_models/Milk_production_optimisation_model_report.docx) | Original written report |
 
-### Milk Production Optimisation
+Download the workbook and open it in Microsoft Excel to inspect the model. The report provides the original case context and analysis. The workbook and report are preserved unchanged.
 
-Business optimisation case focused on production planning
-and resource allocation using spreadsheet modelling.
+## Other projects
 
-**Tools:** Microsoft Excel, mathematical optimisation.
+The [IMDb Rating Prediction](https://github.com/anastasikates/movie-rating-prediction) project now has a dedicated repository. Earlier Python practice notebooks are preserved in the [archive-study-projects branch](../../tree/archive-study-projects).
 
-[View Excel Model and Report](excel_models/)
-
-## Python Practice
-
-Early programming exercises covering:
-
-- Receipt data processing
-- Data filtering and aggregation
-- Custom Python functions
-- String manipulation
-
-[View Python Exercises](python_projects/)
-
-## About Me
-
-Fourth-year Business & Economics student at HSE University
-with interests in data analytics, econometrics, forecasting
-and product development.
-
-[View my GitHub profile](https://github.com/anastasikates)
+[View my analytics portfolio](https://github.com/anastasikates)
